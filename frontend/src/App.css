@@ -1,0 +1,154 @@
+/* Global styling */
+body {
+  font-family: 'Satoshi', sans-serif;
+  background-color: #fafafa;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page title */
+h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+/* Layout */
+section {
+  display: flex;
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem;
+}
+
+/* Card containers */
+.connectors, .alerts {
+  background: white;
+  border-radius: 12px;
+  padding: 0rem 1.5rem 1.5rem 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.connectors {
+  flex: 0.7;
+  position: relative;
+}
+
+.alerts {
+  flex: 1;
+}
+
+/* Section headings */
+.connectors h3, .alerts h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.25rem;
+}
+
+.connectors h4 {
+  margin: 0;
+  font-style: italic;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #666;
+}
+
+/* Doc list */
+.doc_card {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.doc_card:last-child {
+  border-bottom: none;
+}
+
+.doc_card h4 {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #444;
+}
+
+.doc_card a {
+  color: #7b3fe4;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.doc_card a:hover {
+  text-decoration: underline;
+}
+
+/* Add input + button */
+.add-container {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.add-container input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  transition: border 0.2s ease;
+}
+
+.add-container input:focus {
+  outline: none;
+  border-color: #7b3fe4;
+  box-shadow: 0 0 0 2px rgba(123, 63, 228, 0.15);
+}
+
+.add-btn {
+  padding: 0.6rem 1.2rem;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  border: none;
+  background: #7b3fe4;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.add-btn:hover {
+  background: #6933c9;
+}
+
+/* Alerts */
+.alert-item {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.alert-item.good {
+  background: #f3ffe5;
+  border-left: 4px solid #43a05b;
+  color: #077920;
+}
+
+
+.alert-item.mild {
+  background: #fff6e5;
+  border-left: 4px solid #f0a500;
+  color: #8a6400;
+}
+
+.alert-item.severe {
+  background: #ffe5e5;
+  border-left: 4px solid #e53e3e;
+  color: #7a1a1a;
+}
